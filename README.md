@@ -16,3 +16,7 @@ This exercise highlights Java’s flexibility by storing different data types (S
 - Type casting (if needed)
 
 ## 📎 Output Example
+
+```text
+[Hello, 10, 10.5, true]
+```

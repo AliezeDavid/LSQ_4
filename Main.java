@@ -15,7 +15,7 @@ public class Main{
 
         stack.push("Hello"); // String
         stack.push(10);// Integer
-        stack.push(10.5);//Float
+        stack.push(10.5); // Double
         stack.push(true);//boolean
 
         //Is like you are getting the gist now ba?
